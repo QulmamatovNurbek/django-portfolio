@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurbek Qulmamatov | Full-Stack & AI Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            /* Slate 900 */
+            color: #f8fafc;
+            /* Slate 50 */
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.15), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(129, 140, 248, 0.15), transparent 40%);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-2">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-gradient-to-r from-sky-400 to-indigo-500 flex items-center justify-center text-xl font-bold text-white shadow-lg shadow-indigo-500/30">
+                        N
+                    </div>
+                    <span class="font-bold text-xl tracking-tight">Nurbek<span class="text-sky-400">.</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#home" class="hover:text-white transition-colors duration-200">Bosh sahifa</a>
+                    <a href="#about" class="hover:text-white transition-colors duration-200">Men haqimda</a>
+                    <a href="#skills" class="hover:text-white transition-colors duration-200">Ko'nikmalar</a>
+                    <a href="#portfolio" class="hover:text-white transition-colors duration-200">Portfolio</a>
+                    <a href="#contact" class="hover:text-white transition-colors duration-200">Aloqa</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="text-slate-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center pt-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div
+                class="inline-block px-4 py-1.5 rounded-full border border-slate-700/50 bg-slate-800/50 text-sky-400 text-sm font-medium mb-6 backdrop-blur-sm">
+                👋 Assalomu alaykum! Xush kelibsiz
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Men <span class="gradient-text">Nurbek Qulmamatov</span><br />
+                Professional Dasturchiman
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Men Full-Stack & AI Web dasturchiman. Zamonaviy, tezkor va sun'iy intellektga asoslangan mukammal
+                veb-ilovalarni yarataman.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#contact"
+                    class="px-8 py-4 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 text-white font-semibold flex items-center gap-2 hover:shadow-lg hover:shadow-indigo-500/30 transition-all duration-300 hover:-translate-y-1">
+                    Bog'lanish <i class="fas fa-arrow-right text-sm"></i>
+                </a>
+                <a href="#portfolio"
+                    class="px-8 py-4 rounded-xl bg-slate-800 text-slate-200 font-semibold border border-slate-700 hover:bg-slate-700 transition-all duration-300 hover:-translate-y-1">
+                    Loyihalarimni ko'rish
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 border-t border-slate-800/50 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Men <span class="text-indigo-400">Haqimda</span></h2>
+                <div class="w-16 h-1 bg-indigo-500 mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-1 bg-gradient-to-r from-sky-500 to-indigo-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200">
+                    </div>
+                    <div
+                        class="relative aspect-square rounded-2xl bg-slate-800 border border-slate-700 p-8 flex items-center justify-center overflow-hidden">
+                        <i
+                            class="fas fa-code text-9xl text-slate-600 group-hover:text-indigo-400 transition-colors duration-500"></i>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Muammolarga kreativ yechim topuvchi <br> <span
+                            class="text-sky-400">Full-Stack Dasturchi</span></h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Men zamonaviy texnologiyalar orqali bizneslar va insonlar uchun foydali bo'lgan ajoyib dasturiy
+                        mahsulotlar yarataman. Mening maqsadim doimo sifatli, xavfsiz va kelajakka moslashuvchan kod
+                        yozishdir. Sun'iy intellekt darslarini ham o'rganib, uni veb-ilovalarga integratsiya qilaman.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="p-4 rounded-xl bg-slate-800/50 border border-slate-700">
+                            <h4 class="text-sky-400 font-bold text-xl mb-2">3+</h4>
+                            <p class="text-slate-400 text-sm">Yillik Tajriba</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-800/50 border border-slate-700">
+                            <h4 class="text-indigo-400 font-bold text-xl mb-2">20+</h4>
+                            <p class="text-slate-400 text-sm">Muvaffaqiyatli loyihalar</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 px-4 bg-slate-900">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Texnologiyalar <span class="text-sky-400">&
+                        Ko'nikmalar</span></h2>
+                <div class="w-16 h-1 bg-sky-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <!-- Skill 1 -->
+                <div
+                    class="bg-slate-800/50 border border-slate-700 p-6 rounded-2xl text-center hover:bg-slate-800 transition-colors duration-300 group">
+                    <i
+                        class="fab fa-python text-5xl text-blue-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                    <h4 class="font-medium">Python</h4>
+                </div>
+                <!-- Skill 2 -->
+                <div
+                    class="bg-slate-800/50 border border-slate-700 p-6 rounded-2xl text-center hover:bg-slate-800 transition-colors duration-300 group">
+                    <div
+                        class="text-5xl text-emerald-500 mb-4 font-bold font-serif group-hover:scale-110 transition-transform duration-300">
+                        dj</div>
+                    <h4 class="font-medium">Django</h4>
+                </div>
+                <!-- Skill 3 -->
+                <div
+                    class="bg-slate-800/50 border border-slate-700 p-6 rounded-2xl text-center hover:bg-slate-800 transition-colors duration-300 group">
+                    <i
+                        class="fab fa-js-square text-5xl text-yellow-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                    <h4 class="font-medium">JavaScript</h4>
+                </div>
+                <!-- Skill 4 -->
+                <div
+                    class="bg-slate-800/50 border border-slate-700 p-6 rounded-2xl text-center hover:bg-slate-800 transition-colors duration-300 group">
+                    <i
+                        class="fab fa-react text-5xl text-sky-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                    <h4 class="font-medium">React</h4>
+                </div>
+                <!-- Skill 5 -->
+                <div
+                    class="bg-slate-800/50 border border-slate-700 p-6 rounded-2xl text-center hover:bg-slate-800 transition-colors duration-300 group">
+                    <i
+                        class="fas fa-brain text-5xl text-purple-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                    <h4 class="font-medium">AI Tools</h4>
+                </div>
+                <!-- Add more skills as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 px-4 border-t border-slate-800/50 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Tanlangan <span class="text-indigo-400">Loyihalar</span>
+                </h2>
+                <div class="w-16 h-1 bg-indigo-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div
+                    class="group rounded-2xl overflow-hidden bg-slate-800 border border-slate-700 hover:border-indigo-500/50 transition-colors duration-300">
+                    <div class="aspect-video bg-slate-700 relative overflow-hidden flex items-center justify-center">
+                        <i
+                            class="fas fa-shopping-cart text-6xl text-slate-500 group-hover:scale-110 group-hover:text-sky-400 transition-all duration-500"></i>
+                        <div
+                            class="absolute inset-0 bg-slate-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4 hidden">
+                            <!-- Show on hover normally -->
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-sky-500/10 text-sky-400 rounded-md">Django</span>
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-indigo-500/10 text-indigo-400 rounded-md">PostgreSQL</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">E-Commerce
+                            Platforma</h3>
+                        <p class="text-slate-400 text-sm mb-4">Mukammal onlayn do'kon, to'lov tizimlari integratsiyasi
+                            va admin panel bilan.</p>
+                        <a href="#"
+                            class="text-sm font-medium text-white hover:text-sky-400 inline-flex items-center gap-1 transition-colors">
+                            Batafsil ko'rish <i class="fas fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div
+                    class="group rounded-2xl overflow-hidden bg-slate-800 border border-slate-700 hover:border-sky-500/50 transition-colors duration-300">
+                    <div class="aspect-video bg-slate-700 relative overflow-hidden flex items-center justify-center">
+                        <i
+                            class="fas fa-robot text-6xl text-slate-500 group-hover:scale-110 group-hover:text-indigo-400 transition-all duration-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-yellow-500/10 text-yellow-400 rounded-md">Python</span>
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-purple-500/10 text-purple-400 rounded-md">OpenAI
+                                API</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">AI Chat Bot
+                            Integratsiya</h3>
+                        <p class="text-slate-400 text-sm mb-4">Bizneslar uchun mijozlarga xizmat ko'rsatishni
+                            avtomatlashtiruvchi sun'iy intellekt boti.</p>
+                        <a href="#"
+                            class="text-sm font-medium text-white hover:text-sky-400 inline-flex items-center gap-1 transition-colors">
+                            Batafsil ko'rish <i class="fas fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div
+                    class="group rounded-2xl overflow-hidden bg-slate-800 border border-slate-700 hover:border-indigo-500/50 transition-colors duration-300">
+                    <div class="aspect-video bg-slate-700 relative overflow-hidden flex items-center justify-center">
+                        <i
+                            class="fas fa-chart-line text-6xl text-slate-500 group-hover:scale-110 group-hover:text-emerald-400 transition-all duration-500"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-4">
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-sky-500/10 text-sky-400 rounded-md">React</span>
+                            <span
+                                class="px-2 py-1 text-xs font-medium bg-emerald-500/10 text-emerald-400 rounded-md">Django
+                                DRF</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">CRM Tizim</h3>
+                        <p class="text-slate-400 text-sm mb-4">Kompaniyalar uchun mijozlar va savdolarni boshqarish
+                            tizimi, real vaqtda statistika.</p>
+                        <a href="#"
+                            class="text-sm font-medium text-white hover:text-sky-400 inline-flex items-center gap-1 transition-colors">
+                            Batafsil ko'rish <i class="fas fa-chevron-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 bg-slate-900 border-t border-slate-800/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">Kelajakdagi loyihalaringizni <br /><span
+                    class="text-sky-400">birga yaratamiz!</span></h2>
+            <p class="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
+                Yangi g'oyalaringiz bormi? Ularni hayotga tatbiq etishda yordam berishga tayyorman. Menga xabar yozing.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-16">
+                <a href="mailto:example@gmail.com"
+                    class="flex items-center gap-3 px-6 py-4 rounded-xl bg-slate-800 border border-slate-700 hover:border-sky-500 transition-colors group">
+                    <div
+                        class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center group-hover:bg-sky-500/20 transition-colors">
+                        <i class="fas fa-envelope text-slate-400 group-hover:text-sky-400"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-400">Email yozish</p>
+                        <p class="font-medium text-white">nurbek@port.uz</p>
+                    </div>
+                </a>
+                <a href="#"
+                    class="flex items-center gap-3 px-6 py-4 rounded-xl bg-slate-800 border border-slate-700 hover:border-indigo-500 transition-colors group">
+                    <div
+                        class="w-10 h-10 rounded-full bg-slate-700 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors">
+                        <i class="fab fa-telegram-plane text-slate-400 group-hover:text-indigo-400"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs text-slate-400">Telegram</p>
+                        <p class="font-medium text-white">@nurbek_dev</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Simple form -->
+            <form class="max-w-xl mx-auto bg-slate-800/50 p-8 rounded-2xl border border-slate-700 text-left">
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-400 mb-2" for="name">Ismingiz</label>
+                    <input type="text" id="name"
+                        class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500 transition-colors"
+                        placeholder="Ali Valiyev">
+                </div>
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-400 mb-2" for="email">Email manzil</label>
+                    <input type="email" id="email"
+                        class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500 transition-colors"
+                        placeholder="ali@gmail.com">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-slate-400 mb-2" for="message">Xabar</label>
+                    <textarea id="message" rows="4"
+                        class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500 transition-colors"
+                        placeholder="G'oyangiz haqida yozing..."></textarea>
+                </div>
+                <button type="button"
+                    class="w-full py-4 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 text-white font-bold hover:shadow-lg hover:shadow-indigo-500/30 transition-all duration-300">
+                    Xabarni yuborish
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-slate-950 border-t border-slate-800 text-center">
+        <div class="flex justify-center gap-6 mb-6">
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-slate-700 hover:text-white transition-colors">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-slate-700 hover:text-white transition-colors">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-slate-700 hover:text-white transition-colors">
+                <i class="fab fa-twitter"></i>
+            </a>
+        </div>
+        <p class="text-slate-500 text-sm">
+            &copy; 2026 Nurbek Qulmamatov. Barcha huquqlar himoyalangan. Django & Vercel asosida yaratildi.
+        </p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for Anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
